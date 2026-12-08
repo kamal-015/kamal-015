@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Kamal 👋
 
-<!--
-**kamal-015/kamal-015** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Freelance Web Developer | Founder of CRESCONIX
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a developer passionate about building modern websites, exploring AI technologies, and creating digital solutions.
+
+## 🚀 What I Do
+
+- Business Website Development
+- Portfolio Website Development
+- E-commerce Websites
+- Landing Page Development
+- Website Redesign
+- AI & Automation Solutions
+
+## 💻 Technologies & Tools
+
+- HTML
+- CSS
+- JavaScript
+- React
+- Python
+- Git & GitHub
+- VS Code
+
+## 🌟 Featured Projects
+
+- Restaurant Website
+- Textile Business Website
+- Personal Portfolio Website
+- E-commerce Website
+- AI Business Assistant
+
+## 🤝 Available for Freelance Projects
+
+Need a professional website for your business?
+
+Let's build something amazing together!
+
+- 🌐 Portfolio: Coming Soon
+- 📧 Email: Add Your Email
+- 📱 WhatsApp: Add Your Contact Link
+- 💼 LinkedIn: Add Your Profile
+
+---
+
+### CRESCONIX
+Building Digital Experiences That Grow Businesses.
